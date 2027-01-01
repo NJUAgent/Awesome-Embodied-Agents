@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
-  <a href="#survey"><img src="https://img.shields.io/badge/papers-176-3b82f6" alt="Papers: 176"></a>
+  <a href="#survey"><img src="https://img.shields.io/badge/papers-177-3b82f6" alt="Papers: 177"></a>
   <a href="https://github.com/LAMDA-NeSy/Awesome-Embodied-Agents/graphs/contributors"><img src="https://img.shields.io/github/contributors/LAMDA-NeSy/Awesome-Embodied-Agents" alt="GitHub contributors"></a>
   <a href="https://github.com/LAMDA-NeSy/Awesome-Embodied-Agents/commits/main"><img src="https://img.shields.io/github/last-commit/LAMDA-NeSy/Awesome-Embodied-Agents" alt="GitHub last commit"></a>
   <a href="https://github.com/LAMDA-NeSy/Awesome-Embodied-Agents/stargazers"><img src="https://img.shields.io/github/stars/LAMDA-NeSy/Awesome-Embodied-Agents?style=social&amp;label=Stars" alt="GitHub stars"></a>
@@ -194,6 +194,7 @@ The selection draws on the robotics and game-agent surveys above. See the [bench
 | **[StarDojo: Benchmarking Open-Ended Behaviors of Agentic Multimodal LLMs in Production-Living Simulations with Stardew Valley](https://arxiv.org/abs/2507.07445)** | ECCV<br>2026-09 | Stardew Valley | [💻&nbsp;Code](https://github.com/StarDojo2025/stardojo) |
 | **[AgenticSTS: A Bounded-Memory Testbed for Long-Horizon LLM Agents](https://arxiv.org/abs/2607.02255)** | Arxiv<br>2026-07 | Slay The Spire 2 | [💻&nbsp;Code](https://github.com/AlayaLab/AgenticSTS)<br>[🌐&nbsp;Project&nbsp;Page](https://alayalab.github.io/AgenticSTS/) |
 | **[Compiled Agency: Coding Agents as Game AI Researchers -- from a Roguelike to StarCraft II and Civilization](https://arxiv.org/abs/2609.18996)** | Arxiv<br>2026-07 | Roguelike; StarCraft II; Freeciv | — |
+| **[GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents](https://arxiv.org/abs/2603.24329)** | ACL<br>2026-07 | Counter-Strike 2; Battlefield 6; Minecraft; Elden Ring; Multi-Game Video Understanding | [💻&nbsp;Code](https://github.com/HATS-ICT/GameplayQA)<br>[🌐&nbsp;Project&nbsp;Page](https://hats-ict.github.io/gameplayqa/) |
 | **[GameVerse: Can Vision-Language Models Learn from Video-based Reflection?](https://arxiv.org/abs/2603.06656)** | ICML<br>2026-07 | Angry Birds; Plants Vs. Zombies; Tic-Tac-Toe | [💻&nbsp;Code](https://github.com/THUSI-Lab/GameVerse)<br>[🌐&nbsp;Project&nbsp;Page](https://gameverse-bench.github.io/) |
 | **[RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies](https://arxiv.org/abs/2607.04434)** | Arxiv<br>2026-07 | Manipulation; Long-Horizon Execution | [💻&nbsp;Code](https://github.com/RoboDojo-Benchmark/RoboDojo)<br>[🌐&nbsp;Project&nbsp;Page](https://robodojo-benchmark.com/) |
 | **[RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies](https://arxiv.org/abs/2603.04639)** | ICML<br>2026-07 | Manipulation; Temporal, Spatial, Object, And Procedural Memory | [💻&nbsp;Code](https://github.com/RoboMME/robomme_benchmark)<br>[🌐&nbsp;Project&nbsp;Page](https://robomme.github.io/) |
